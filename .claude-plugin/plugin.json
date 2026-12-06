@@ -1,0 +1,11 @@
+{
+  "name": "dash",
+  "version": "0.1.0",
+  "description": "Car-dashboard band above the prompt: live, this-chat and all-time token usage per model, context gauge, cost estimate, duration, skill marker",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "peccosan"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/peccosan/claude-dash"
+}
